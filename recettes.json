@@ -747,6 +747,11 @@
           "name": "Céleri",
           "qty": 1,
           "unit": "unité(s)"
+        },
+        {
+          "name": "Oignon rouge",
+          "qty": 1,
+          "unit": "unité(s)"
         }
       ]
     },
