@@ -752,6 +752,11 @@
           "name": "Oignon rouge",
           "qty": 1,
           "unit": "unité(s)"
+        },
+        {
+          "name": "Bouquet garni",
+          "qty": 1,
+          "unit": "unité(s)"
         }
       ]
     },
