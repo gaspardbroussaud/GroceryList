@@ -990,12 +990,12 @@
           "unit": "kg"
         },
         {
-          "name": "Crème Liquide",
+          "name": "Crème Liquide entière",
           "qty": 300,
           "unit": "g"
         },
         {
-          "name": "Crème Fraiche",
+          "name": "Crème Fraiche optionnel",
           "qty": 2,
           "unit": "tsp"
         },
@@ -1026,8 +1026,13 @@
         },
         {
           "name": "oignon rouge",
-          "qty": 1,
+          "qty": 4,
           "unit": "unité(s)"
+        },
+        {
+          "name": "Lait",
+          "qty": 250,
+          "unit": "ml"
         }
       ]
     },
