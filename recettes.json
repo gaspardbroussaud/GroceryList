@@ -1238,67 +1238,6 @@
           "unit": "g"
         }
       ]
-    },
-    {
-      "id": "1796498432828",
-      "name": "Poulet Riz",
-      "ingredients": [
-        {
-          "name": "Hauts cuisse de poulet",
-          "qty": 2,
-          "unit": "unité(s)"
-        },
-        {
-          "name": "Farine",
-          "qty": 60,
-          "unit": "g"
-        },
-        {
-          "name": "3 échalotes",
-          "qty": 3,
-          "unit": "unité(s)"
-        },
-        {
-          "name": "crème liquide 30-40%",
-          "qty": 300,
-          "unit": "ml"
-        },
-        {
-          "name": "Paprika",
-          "qty": 3,
-          "unit": "tbsp"
-        },
-        {
-          "name": "Piment doux",
-          "qty": 1,
-          "unit": "tbsp"
-        },
-        {
-          "name": "herbes de provence",
-          "qty": 1,
-          "unit": "tbsp"
-        },
-        {
-          "name": "Tomate séchée",
-          "qty": 3,
-          "unit": "unité(s)"
-        },
-        {
-          "name": "gousse d’ail",
-          "qty": 3,
-          "unit": "unité(s)"
-        },
-        {
-          "name": "Parmesan",
-          "qty": 50,
-          "unit": "g"
-        },
-        {
-          "name": "Persil",
-          "qty": 1,
-          "unit": "unité(s)"
-        }
-      ]
     }
   ]
 }
