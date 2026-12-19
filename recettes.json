@@ -1243,6 +1243,67 @@
           "unit": "g"
         }
       ]
+    },
+    {
+      "id": "1797703173162",
+      "name": "Riz poireaux saumon",
+      "ingredients": [
+        {
+          "name": "Oignon",
+          "qty": 1,
+          "unit": "unité(s)"
+        },
+        {
+          "name": "Poireau",
+          "qty": 2,
+          "unit": "unité(s)"
+        },
+        {
+          "name": "Gousse d’ail",
+          "qty": 1,
+          "unit": "unité(s)"
+        },
+        {
+          "name": "Moutarde",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Crème légère",
+          "qty": 20,
+          "unit": "cl"
+        },
+        {
+          "name": "Saumon",
+          "qty": 2,
+          "unit": "unité(s)"
+        },
+        {
+          "name": "Miel",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Sauce soja sucrée",
+          "qty": 5,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Jus de citron",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Gingembre",
+          "qty": 1,
+          "unit": "pincée(s)"
+        },
+        {
+          "name": "Riz",
+          "qty": 180,
+          "unit": "g"
+        }
+      ]
     }
   ]
 }
